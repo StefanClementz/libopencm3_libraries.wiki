@@ -1,1 +1,1 @@
-I don't know if all FrSky recievers output the same signal.
+The FrSky x8r reciever outputs an sbus signal
