@@ -1,1 +1,1 @@
-This is a collection of small libraries that I have made using the OpenCM3 library. If there is obvious evidence for platformIO, the src folder contains a working example and the library can be found in the lib folder. If there is any obvious improvements to be made, please let me know.
+This wiki will hopefully consist of somewhat in-depth explanations of each library primarily for my own sake to remember what I have done.
