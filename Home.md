@@ -1,1 +1,1 @@
-Welcome to the libopencm3_libraries wiki!
+This is a collection of small libraries that I have made using the OpenCM3 library. If there is obvious evidence for platformIO, the src folder contains a working example and the library can be found in the lib folder. If there is any obvious improvements to be made, please let me know.
