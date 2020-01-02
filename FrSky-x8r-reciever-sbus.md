@@ -1,1 +1,1 @@
-test
+I don't know if all FrSky recievers output the same signal.
