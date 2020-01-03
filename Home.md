@@ -1,1 +1,1 @@
-This wiki will hopefully consist of somewhat in-depth explanations of each library primarily for my own sake to remember what I have done.
+This wiki will hopefully consist of somewhat in-depth explanations of each library primarily for my own sake to remember.
