@@ -4,7 +4,7 @@ The FrSky x8r reciever contains 8 traditional pwm-like signals with a period of 
 
 ## The SBUS protocol
 
-The FrSky SBUS allows for 16 channel use through a single signal wire which is obviously to prefer for a controller with a limited number of IO ports. SBUS is a **inverted** USART protocol with a baud rate of 100000. Fig. 1 shows the signal that was measured using an oscilloscope over a period of 10 milliseconds. Three frames are seen in the figure. Each frame consists of 25 bytes of data are transmitted over 3 milliseconds and a new frame begins to be transmitted every 9 milliseconds.
+The FrSky SBUS allows for 16 channel use through a single signal wire which is obviously to prefer for a controller with a limited number of IO ports. SBUS is a **inverted** USART protocol with a baud rate of 100000. Fig. 1 shows the signal that was measured using an oscilloscope over a period of 20 milliseconds. Three frames are seen in the figure. Each frame consists of 25 bytes of data that are transmitted over 3 milliseconds and a  new frame begins to be transmitted every 9 milliseconds.
 
 [[figures/sbus_frames.png|width=450px|float|alt=sbus_frames]]  
 _Fig. 1: Sbus frames_
@@ -31,4 +31,4 @@ There are two obvious ways to decode an SBUS signal.
 
 1. Trigger timers on individual IO changes to measure time of high/low over a frame and decode the message after a frame has passed. The pro here is that the SBUS signal can be read straight off but it might be difficult to configure on the microcontroller without spending significant CPU time on interrupts.
 
-2. Use a [NOT gate](https://en.wikipedia.org/wiki/Inverter_(logic_gate)) to convert the signal into a traditional USART signal with baud rate 100000, even parity, and two stop bits. This is currently the implemented method in this [library](https://github.com/StefanClementz/libopencm3_libraries/tree/master/FrSky_x8r_SBUS)
+2. Use a [NOT gate](https://en.wikipedia.org/wiki/Inverter_(logic_gate)), i.e., change low<->high, to convert the signal into a traditional USART signal with baud rate 100000, even parity, and two stop bits. This is currently the method implemented in this [library](https://github.com/StefanClementz/libopencm3_libraries/tree/master/FrSky_x8r_SBUS)
