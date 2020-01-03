@@ -25,6 +25,8 @@ _Fig. 2: Sbus packets_
 For SBUS, each channel data consists of 11 consecutive bits. Example:
 
     ch1: | b_2 b_1 b_0 a_7 a_6 a_5 a_4 a_3 a_2 a_1 a_0|
+    ch2: | c_6 c_5 c_4 c_3 c_2 c_1 b_7 b_6 b_5 b_4 b_3|
+    etc.
 
 ## Decoding SBUS
 There are two obvious ways to decode an SBUS signal.
